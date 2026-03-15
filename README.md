@@ -75,7 +75,7 @@ To explore a problem and run the Java demonstration:
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/awesome-system-design-problems.git
+   git clone https://github.com/nitesh1741/awesome-system-design-problems.git
    cd awesome-system-design-problems
    ```
 
